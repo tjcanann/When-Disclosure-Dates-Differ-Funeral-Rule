@@ -1,0 +1,29 @@
+phone7,survey_year,canonical_name,owner,brand,gpl_date,prev2,L_direct_cremation,direct_cremation,next_dc,dDC,reverses,returns_to_t2,twin_same_change,survey_note,pattern,in_main
+2372365,2017,Mortuary,,,2015-11-20,895.0,1225.0,1325.0,1325.0,100.0,0.0,0.0,False,,"persistent, unexplained",True
+2372365,2023,Mortuary,,,2019-09-03,1425.0,1425.0,1525.0,1595.0,100.0,0.0,0.0,False,,"persistent, unexplained",True
+2372365,2024,Mortuary,,,2019-09-03,1425.0,1525.0,1595.0,,70.0,,0.0,False,,"persistent, unexplained",True
+3089188,2014,Bastrop Providence Funeral Home,,,2012-12-01,,1995.0,2090.0,,95.0,,,False,,"persistent, unexplained",True
+3525909,2014,Providence Funeral Home,,,2012-11-05,,1995.0,2090.0,2090.0,95.0,0.0,,False,,"persistent, unexplained",True
+3525909,2017,Providence Funeral Home,,,2015-10-01,2090.0,2290.0,2190.0,2390.0,-100.0,0.0,0.0,False,,"persistent, unexplained",True
+3656000,2018,"Life Celebration by Franklin, A",,,2012-11-30,1840.0,1840.0,2140.0,,300.0,,0.0,False,,"persistent, unexplained",True
+3656000,2021,"Life Celebration by Franklin, A",,,2019-03-25,,2390.0,2645.0,2645.0,255.0,0.0,,False,,"persistent, unexplained",True
+3923676,2018,Los Angeles Funeral Home,,,2017-01-15,1620.0,2765.0,3110.0,3110.0,345.0,0.0,0.0,False,,"persistent, unexplained",True
+3962300,2016,Thomason Funeral Home,Thomason_family,Thomason,2014-10-01,2900.0,2900.0,2450.0,,-450.0,,0.0,True,,same change at sister location,True
+3982343,2017,Eeds Funeral Home,,,2015-01-01,2750.0,2750.0,2300.0,2650.0,-450.0,0.0,0.0,False,FCACTX note: GPL excludes crematory fee; director said by phone it is included,survey note on crematory fee,True
+3982343,2022,Eeds Funeral Home,,,2021-01-01,2600.0,3200.0,3500.0,3500.0,300.0,0.0,0.0,False,,"persistent, unexplained",True
+4443355,2015,Mission Serenity Chapel (South Side),Mission_family,Mission,2011-03-01,2635.0,2635.0,2735.0,3035.0,100.0,0.0,0.0,False,,"persistent, unexplained",True
+4721934,2017,Phillips-Upshaw & Richard Funeral Home,,,2015-01-01,1310.0,995.0,1310.0,1410.0,315.0,0.0,1.0,False,,reverses (up-down),True
+4721934,2021,Phillips-Upshaw & Richard Funeral Home,,,2020-01-01,1410.0,1445.0,1595.0,1595.0,150.0,0.0,0.0,False,,"persistent, unexplained",True
+4721934,2024,Phillips-Upshaw & Richard Funeral Home,,,2022-02-15,1595.0,1995.0,2185.0,,190.0,,0.0,False,,"persistent, unexplained",True
+4764355,2015,Mission Funeral Home (East Side),Mission_family,Mission,2011-04-01,2335.0,2335.0,2495.0,2435.0,160.0,0.0,0.0,False,,"persistent, unexplained",True
+4764355,2016,Mission Funeral Home (East Side),Mission_family,Mission,2011-04-01,2335.0,2495.0,2435.0,4110.0,-60.0,0.0,0.0,False,,"persistent, unexplained",True
+4769128,2016,King-Tears Mortuary,,,2012-10-24,1540.0,1540.0,1640.0,1940.0,100.0,0.0,0.0,False,,"persistent, unexplained",True
+4769128,2017,King-Tears Mortuary,,,2012-10-24,1540.0,1640.0,1940.0,1940.0,300.0,0.0,0.0,False,,"persistent, unexplained",True
+4777495,2014,"Simple Tradition, A (no website)",,,2008-04-15,,825.0,1025.0,1170.0,200.0,0.0,,False,,"persistent, unexplained",False
+4777495,2015,"Simple Tradition, A (no website)",,,2008-04-15,825.0,1025.0,1170.0,1440.0,145.0,0.0,0.0,False,,"persistent, unexplained",True
+7101032,2020,ATX Cremation:,,,2018-03-15,,2895.0,1495.0,,-1400.0,,,False,,"persistent, unexplained",False
+8472226,2016,Thomason Funeral Home,Thomason_family,Thomason,2014-10-01,2900.0,2900.0,2450.0,,-450.0,,0.0,True,,same change at sister location,True
+8755713,2018,O’Bannon Funeral Home,,,2014-10-01,2595.0,2595.0,2945.0,2595.0,350.0,1.0,0.0,False,,reverses (up-down),True
+8755713,2019,O’Bannon Funeral Home,,,2014-10-01,2595.0,2945.0,2595.0,2595.0,-350.0,0.0,1.0,False,,reverses (up-down),True
+8755713,2021,O’Bannon Funeral Home,,,2019-02-01,2595.0,2595.0,2945.0,3020.0,350.0,0.0,0.0,False,,"persistent, unexplained",True
+8755713,2022,O’Bannon Funeral Home,,,2019-02-01,2595.0,2945.0,3020.0,3020.0,75.0,0.0,0.0,False,,"persistent, unexplained",True

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Economics Letters analysis: verification of Austin headline numbers, the
+"""Main analysis for the paper: verification of Austin headline numbers, the
 list-age test with each outcome on its own, misclassification diagnostics, and
 the Austin two-year-gap benchmark. Input: analytic_panel.csv written by ../austin_pipeline.
 Pairs are rebuilt exactly as in worksheet_revision_analysis.py (348 intervals)."""

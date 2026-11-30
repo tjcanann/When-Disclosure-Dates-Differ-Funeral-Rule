@@ -1,0 +1,47 @@
+\begin{table}[H]\centering\footnotesize
+\caption{Prior price-list age and the two measures of repricing, Greater Austin.}\label{tab:A13}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccc@{}}\toprule
+Outcome: & Date change & Price change & Date change & Price change \\ Also controls for: & -- & -- & Price change & Date change \\ & (1) & (2) & (3) & (4) \\\midrule
+\multicolumn{5}{@{}l}{\emph{Establishment and year effects}}\\
+Prior list age (years) & 0.088 & 0.045 & 0.065 & $-$0.005 \\
+ & (0.038) & (0.022) & (0.037) & (0.027) \\
+ & [0.016] & [0.062] & [0.096] & [0.869] \\
+\multicolumn{5}{@{}l}{\emph{Year effects only}}\\
+Prior list age (years) & $-$0.076 & $-$0.008 & $-$0.072 & 0.034 \\
+ & (0.022) & (0.018) & (0.021) & (0.017) \\
+ & [0.006] & [0.673] & [0.016] & [0.099] \\
+\bottomrule\end{tabular*}
+\begin{minipage}{\textwidth}\vspace{3pt}\scriptsize Notes: Linear probability models; 348 intervals, 53 establishments. Clustered standard errors in parentheses; wild-cluster bootstrap $p$-values (4,999 draws) in brackets. This was Table 2 of the submitted version. Columns (3) and (4) each condition on the other outcome and are shown only for comparison with that version. List age is built from the date, so these coefficients do not test whether the date's errors are related to list age (Table~\ref{tab:A15}).\end{minipage}
+\end{table}
+\begin{table}[H]\centering\footnotesize
+\caption{Prior list age: additional specifications.}\label{tab:A14}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcc@{}}\toprule
+Outcome and sample & Coefficient on prior list age & $N$ \\\midrule
+Price change, same-date intervals only & 0.015 (0.043) [0.826] & 122 \\
+Price change, new-date intervals only & $-$0.007 (0.025) [0.755] & 226 \\
+Date change, cremation/fee sample & 0.082 (0.041) [0.049] & 304 \\
+Cremation or fee change, cremation/fee sample & 0.065 (0.037) [0.076] & 304 \\
+Date minus price change, establishment and year effects & 0.044 (0.039) [0.285] & 348 \\
+Date minus price change, year effects only & $-$0.069 (0.023) [0.030] & 348 \\
+\bottomrule\end{tabular*}
+\begin{minipage}{\textwidth}\vspace{3pt}\scriptsize Notes: Linear probability models; the first five rows include establishment and year effects. Establishment-clustered standard errors in parentheses; wild-cluster bootstrap $p$-values in brackets. The cremation/fee sample is the 304 intervals at which both direct cremation and the fee are comparable.\end{minipage}
+\end{table}
+\begin{table}[H]\centering\footnotesize
+\caption{List-age coefficients when the true hazard is constant.}\label{tab:A15}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccc@{}}\toprule
+Simulated process & Establishment and year effects & Year effects only & Date $-$ $J\times$price \\\midrule
+\multicolumn{4}{@{}l}{\emph{Date measured perfectly}}\\
+Homogeneous hazard, $p=0.65$ & 0.091 (0.027) & 0.003 (0.024) & 0 \\
+Heterogeneous, Beta(2.6, 1.4) & 0.076 (0.023) & $-$0.068 (0.021) & 0 \\
+More heterogeneous, Beta(1.3, 0.7) & 0.063 (0.020) & $-$0.101 (0.015) & 0 \\
+Heterogeneous, Beta(2.72, 1.28) & 0.077 (0.024) & $-$0.070 (0.022) & 0 \\
+\multicolumn{4}{@{}l}{\emph{Date misclassifies repricing at Austin's rates (Sens.\ 0.831, Spec.\ 0.739)}}\\
+Heterogeneous, Beta(2.72, 1.28) & 0.089 (0.026) & $-$0.022 (0.025) & 0.065 [0.021, 0.111] \\
+More heterogeneous, Beta(1.36, 0.64) & 0.084 (0.026) & $-$0.039 (0.024) & 0.064 [0.023, 0.112] \\
+Austin estimate & 0.088 & $-$0.076 & 0.063 \\
+\bottomrule\end{tabular*}
+\begin{minipage}{\textwidth}\vspace{3pt}\scriptsize Notes: Mean (standard deviation) of the coefficient on prior list age in a regression of the date-change indicator, over 500 simulated panels of 53 providers and seven annual intervals. Each provider changes prices with a constant probability drawn as shown, so there is no duration dependence. Upper panel: the date is the price change itself (hazard mean 0.65, Austin's date-change frequency; the last row uses mean 0.68, Austin's price-change frequency). Lower panel: the date is a misclassified copy of the price change with Austin's sensitivity and specificity, unrelated to any covariate; list age is built from the date. Last column, with establishment and year effects: the date coefficient minus $J$ times the price coefficient, which is zero under nondifferential error if the estimator were unbiased; brackets give the 2.5th and 97.5th percentiles. Initial list age is uniform on $[0,3]$ years; a list issued during an interval is uniform on $[0,1]$ years old at the next survey; otherwise age rises by one year.\end{minipage}
+\end{table}

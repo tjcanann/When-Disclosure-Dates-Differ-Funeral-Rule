@@ -8,7 +8,9 @@ authors:
     affiliation: "Department of Economics and Finance, College of Business, Louisiana Tech University"
     email: tcanann@latech.edu
 license: MIT
-date-released: 2026-10-07
+date-released: 2026-11-23
+version: "Revised version, November 2026"
+repository-code: "https://github.com/tjcanann/When-Disclosure-Dates-Differ-Funeral-Rule"
 url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7548560"
 preferred-citation:
   type: report

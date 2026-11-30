@@ -1,0 +1,14 @@
+{
+  "components": {
+    "abstract": 188,
+    "keywords_jel": 18,
+    "main_text": 1603,
+    "statements": 93,
+    "references": 231,
+    "tables_captions_cells_notes": 239,
+    "table_captions_and_notes_only": 134
+  },
+  "AEL_text_refs_captions_notes": 1968,
+  "text_refs_full_tables": 2073,
+  "everything": 2372
+}

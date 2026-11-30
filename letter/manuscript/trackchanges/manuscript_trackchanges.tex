@@ -1,0 +1,532 @@
+%DIF 1-5c1-5
+%DIF LATEXDIFF DIFFERENCE FILE
+%DIF DEL submitted.tex   Mon Nov 23 15:19:23 2026
+%DIF ADD revised.tex     Mon Nov 23 15:19:23 2026
+%DIF < % Build targets (thin wrappers that \input this file):
+%DIF < %   anon.tex      anonymized manuscript for double-anonymous review (no author, no acknowledgments, data link withheld)
+%DIF < %   ssrn.tex      named working paper with the online appendix appended
+%DIF < %   titlepage.tex separate title page for the journal submission
+%DIF < %   appendix.tex  stand-alone online appendix
+%DIF -------
+% Revised version (November 2026). Element order follows the journal's instructions: %DIF > 
+% title page; abstract; keywords; main text (introduction, materials and methods, results, discussion); %DIF > 
+% acknowledgments; declaration of interest; references; tables with captions, each on its own page. %DIF > 
+% Build targets: compile this file for the named journal manuscript; anon.tex (\ANON) hides the author; %DIF > 
+% ssrn.tex (\SSRN) appends the online appendix. %DIF > 
+%DIF -------
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,microtype,float,setspace}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\DataURL}{https://github.com/tjcanann/When-Disclosure-Dates-Differ-Funeral-Rule}
+%DIF < % \newcommand{\DataDOI}{10.5281/zenodo.<number>}   % add if a Zenodo DOI is minted
+%DIF -------
+\doublespacing %DIF > 
+%DIF < \onehalfspacing
+%DIF < 
+%DIF < \title{When Disclosure Dates and Prices Diverge:\\ Evidence from the Funeral Rule}
+%DIF < 
+%DIF <   \author{Taylor J. Canann\\[6pt]
+%DIF <   {\small Department of Economics and Finance, College of Business}\\
+%DIF <   {\small Louisiana Tech University}\\
+%DIF <   {\small tcanann@latech.edu}\\
+%DIF <   {\small ORCID: 0000-0002-1416-2604}}
+%DIF <   \date{}
+%DIF DELETED TITLE COMMANDS FOR MARKUP
+\title{\DIFdelbegin \DIFdel{When Disclosure Dates and Prices Diverge:}%DIFDELCMD < \\ %%%
+\DIFdel{Evidence from the Funeral Rule}\DIFdelend }%DIFAUXCMD
+\date{}%DIFAUXCMD
+\author{\DIFdelbegin \DIFdel{Taylor J. Canann}%DIFDELCMD < \\[6pt]
+%DIFDELCMD <   {\small %%%
+\DIFdel{Department of Economics and Finance, College of Business}%DIFDELCMD < }\\
+%DIFDELCMD <   {\small %%%
+\DIFdel{Louisiana Tech University}%DIFDELCMD < }\\
+%DIFDELCMD <   {\small %%%
+\DIFdel{tcanann@latech.edu}%DIFDELCMD < }\\
+%DIFDELCMD <   {\small %%%
+\DIFdel{ORCID: 0000-0002-1416-2604}%DIFDELCMD < }%%%
+\DIFdelend }%DIFAUXCMD
+%DIF PREAMBLE EXTENSION ADDED BY LATEXDIFF
+%DIF UNDERLINE PREAMBLE %DIF PREAMBLE
+\RequirePackage[normalem]{ulem} %DIF PREAMBLE
+\RequirePackage{color}\definecolor{RED}{rgb}{1,0,0}\definecolor{BLUE}{rgb}{0,0,1} %DIF PREAMBLE
+\providecommand{\DIFaddtex}[1]{{\protect\color{blue}\uwave{#1}}} %DIF PREAMBLE
+\providecommand{\DIFdeltex}[1]{{\protect\color{red}\sout{#1}}}                      %DIF PREAMBLE
+%DIF SAFE PREAMBLE %DIF PREAMBLE
+\providecommand{\DIFaddbegin}{} %DIF PREAMBLE
+\providecommand{\DIFaddend}{} %DIF PREAMBLE
+\providecommand{\DIFdelbegin}{} %DIF PREAMBLE
+\providecommand{\DIFdelend}{} %DIF PREAMBLE
+\providecommand{\DIFmodbegin}{} %DIF PREAMBLE
+\providecommand{\DIFmodend}{} %DIF PREAMBLE
+%DIF FLOATSAFE PREAMBLE %DIF PREAMBLE
+\providecommand{\DIFaddFL}[1]{\DIFadd{#1}} %DIF PREAMBLE
+\providecommand{\DIFdelFL}[1]{\DIFdel{#1}} %DIF PREAMBLE
+\providecommand{\DIFaddbeginFL}{} %DIF PREAMBLE
+\providecommand{\DIFaddendFL}{} %DIF PREAMBLE
+\providecommand{\DIFdelbeginFL}{} %DIF PREAMBLE
+\providecommand{\DIFdelendFL}{} %DIF PREAMBLE
+%DIF HYPERREF PREAMBLE %DIF PREAMBLE
+\providecommand{\DIFadd}[1]{\texorpdfstring{\DIFaddtex{#1}}{#1}} %DIF PREAMBLE
+\providecommand{\DIFdel}[1]{\texorpdfstring{\DIFdeltex{#1}}{}} %DIF PREAMBLE
+%DIF COLORLISTINGS PREAMBLE %DIF PREAMBLE
+\RequirePackage{listings} %DIF PREAMBLE
+\RequirePackage{color} %DIF PREAMBLE
+\lstdefinelanguage{DIFcode}{ %DIF PREAMBLE
+%DIF DIFCODE_UNDERLINE %DIF PREAMBLE
+  moredelim=[il][\color{red}\sout]{\%DIF\ <\ }, %DIF PREAMBLE
+  moredelim=[il][\color{blue}\uwave]{\%DIF\ >\ } %DIF PREAMBLE
+} %DIF PREAMBLE
+\lstdefinestyle{DIFverbatimstyle}{ %DIF PREAMBLE
+	language=DIFcode, %DIF PREAMBLE
+	basicstyle=\ttfamily, %DIF PREAMBLE
+	columns=fullflexible, %DIF PREAMBLE
+	keepspaces=true %DIF PREAMBLE
+} %DIF PREAMBLE
+\lstnewenvironment{DIFverbatim}{\lstset{style=DIFverbatimstyle}}{} %DIF PREAMBLE
+\lstnewenvironment{DIFverbatim*}{\lstset{style=DIFverbatimstyle,showspaces=true}}{} %DIF PREAMBLE
+%DIF END PREAMBLE EXTENSION ADDED BY LATEXDIFF
+
+\begin{document}
+\DIFdelbegin %DIFDELCMD < \maketitle
+%DIFDELCMD < \begin{abstract}
+%DIFDELCMD < %%%
+\DIFdelend %DIF >  ---------------------------------------------------------------- title page
+\DIFaddbegin \begin{titlepage}
+\begin{center}
+{\Large\bfseries \DIFadd{When Disclosure Dates and Prices Diverge:}\\ \DIFadd{Evidence from the Funeral Rule}\par}
+\vspace{2em}
+
+{\large \DIFadd{Taylor J. Canann}\par}
+\vspace{1em}
+\DIFadd{Department of Economics and Finance, College of Business, Louisiana Tech University,}\\
+\DIFadd{504 W.\ Texas Ave., Ruston, LA 71270, USA}\par
+\vspace{1em}
+\DIFadd{Corresponding author: Taylor J. Canann, }\href{mailto:tcanann@latech.edu}{\DIFadd{tcanann@latech.edu}}\par
+\DIFadd{ORCID: 0000-0002-1416-2604}\par
+\vspace{1em}
+\DIFadd{Data and code: }\url{\DataURL}\par
+
+\vspace{2em}
+
+\IfFileExists{../wordcount_line.tex}{\small Word count: 1,968 words including references and table captions and notes (2,073 counting every table cell); abstract 188 words.
+\par}{}
+
+\end{center}
+\end{titlepage}
+
+%DIF >  ---------------------------------------------------------------- abstract and keywords
+\DIFaddend \noindent\DIFdelbegin \DIFdel{A new }\DIFdelend \DIFaddbegin \textbf{\DIFadd{Abstract}}
+
+\noindent \DIFadd{Does an unchanged }\DIFaddend effective date on a \DIFdelbegin \DIFdel{mandated price list is often read as evidence of repricing. In 348 audited annual intervals of Greater Austin }\DIFdelend \DIFaddbegin \DIFadd{price list mean unchanged prices? Consumer groups and researchers often assume so. I test the assumption with }\DIFaddend funeral-home price lists\DIFdelbegin \DIFdel{(}\DIFdelend \DIFaddbegin \DIFadd{, which the U.S. Funeral Rule requires to carry a date. Annual surveys of Greater Austin, }\DIFaddend 2013--2024\DIFdelbegin \DIFdel{), headline priceschanged in 87.2}\DIFdelend \DIFaddbegin \DIFadd{, report both the date and the prices, giving 348 intervals in which the same funeral home appears in consecutive surveys. Prices changed in 87}\DIFaddend \% of intervals with a new date and \DIFdelbegin \DIFdel{32.8\% }\DIFdelend \DIFaddbegin \DIFadd{in 33\% of intervals }\DIFaddend with an unchanged date\DIFdelbegin \DIFdel{, and the gap survives removing changes that reverse}\DIFdelend . The date \DIFdelbegin \DIFdel{flags 83.1\% of price changes and 73.9\% of stable intervals, so date-based linear probability models recover }\DIFdelend \DIFaddbegin \DIFadd{tracks the price-list line it governs. Of 100 changes in the basic-services fee, 98 came with a new date. It misses 12--15\% of changes in cremation and burial prices, which the survey builds partly from items priced elsewhere. As a regression outcome, the date shrinks effects to }\DIFaddend 57\% of \DIFdelbegin \DIFdel{true effects when date }\DIFdelend \DIFaddbegin \DIFadd{their true size, but only if its }\DIFaddend errors are unrelated to the regressors. \DIFdelbegin \DIFdel{For price-list age, a regressor built from the dates, they are not}\DIFdelend \DIFaddbegin \DIFadd{They are not. A date-based regression shows homes of multi-location owners repricing 16 points more often than independents, while prices show no difference. Dates slightly overstate the rigidity of the list as a whole and understate the rigidity of any single price}\DIFaddend .
+
+\medskip\noindent\textbf{Keywords:} price disclosure; Funeral Rule; price rigidity; misclassification; measurement error\\
+\textbf{JEL codes:} C81, D18, E31, L11, L84
+\DIFdelbegin %DIFDELCMD < \end{abstract}
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \clearpage
+\DIFaddend 
+
+%DIF >  ---------------------------------------------------------------- main text
+\section{Introduction}
+\DIFdelbegin \DIFdel{Many price-disclosure rules require the disclosed document to carry a date . }\DIFdelend \DIFaddbegin \DIFadd{Does an unchanged date on a price list mean unchanged prices? }\DIFaddend Under the U.S. Federal Trade Commission's Funeral Rule, every funeral provider must offer a General Price List (GPL) \DIFdelbegin \DIFdel{stating }\DIFdelend \DIFaddbegin \DIFadd{that states }\DIFaddend the date from which its prices apply \citep{ftc_funeral_rule_guide}. \DIFdelbegin \DIFdel{Anyone who cannot observe prices continuously is tempted to read }\DIFdelend \DIFaddbegin \DIFadd{Consumer groups that survey these lists treat }\DIFaddend an unchanged date as unchanged prices\DIFdelbegin \DIFdel{, and consumer organizations that survey these lists carry prices forward when no new list arrives: the }\DIFdelend \DIFaddbegin \DIFadd{. The }\DIFaddend Kansas City survey of 2020\DIFdelbegin \DIFdel{marks }\DIFdelend \DIFaddbegin \DIFadd{, for example, carried forward }\DIFaddend 25 of 113 entries \DIFdelbegin \DIFdel{as retained }\DIFdelend from 2018 \DIFdelbegin \DIFdel{, and the Finger Lakes survey of 2025 reports a list dated 2019 \mbox{%DIFAUXCMD
+\citep{fcagkc2020,fcafl2025}}\hskip0pt%DIFAUXCMD
+. Whether that inference is safe matters because the frequency and timing of price changes are central moments in the study }\DIFdelend \DIFaddbegin \DIFadd{\mbox{%DIFAUXCMD
+\citep{fcagkc2020}}\hskip0pt%DIFAUXCMD
+. Researchers who time price changes from dated documents, such as catalogs \mbox{%DIFAUXCMD
+\citep{kashyap_1995}}\hskip0pt%DIFAUXCMD
+, make the same assumption. If it fails, studies }\DIFaddend of price rigidity \DIFdelbegin \DIFdel{\mbox{%DIFAUXCMD
+\citep{nakamura_steinsson_2008}}\hskip0pt%DIFAUXCMD
+.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{I test it with a validation design: for the same provider in consecutive annual surveys, I observe both the reported effective date and the recorded prices.
+Posted-price documents have long been used to time price changes \mbox{%DIFAUXCMD
+\citep{kashyap_1995,fisher_konieczny_2000}}\hskip0pt%DIFAUXCMD
+; the question here is whether a document's own date records that timing. }\DIFdelend \DIFaddbegin \DIFadd{misstate how often prices change \mbox{%DIFAUXCMD
+\citep{nakamura_steinsson_2008}}\hskip0pt%DIFAUXCMD
+, and regressions with a date change as the outcome are biased.
+}\DIFaddend 
+
+\DIFdelbegin \DIFdel{Prices change in 87.2}\DIFdelend \DIFaddbegin \DIFadd{This letter asks how well a disclosed effective date records repricing, using Greater Austin, where a consumer group publishes each funeral home's GPL date and prices every year. Four results follow. First, prices changed in 87}\DIFaddend \% of intervals with a new date and \DIFdelbegin \DIFdel{32.8}\DIFdelend \DIFaddbegin \DIFadd{in 33}\DIFaddend \% with an unchanged \DIFdelbegin \DIFdel{one, a gap that survey noise does not explain. The dategets the frequency of price changes nearly right (64.9\% versus 68.1\%) but misclassifies one interval in five. For regressions that use a date change as the outcome, this implies an attenuation factor of 0.570, but only }\DIFdelend \DIFaddbegin \DIFadd{date. Second, the date tracks the GPL line it governs better than the survey's bundle prices. Third, a date-based regression recovers 57\% of a true effect }\DIFaddend when the date's errors are unrelated to the regressors; \DIFdelbegin \DIFdel{for price-list age, a regressor built from the dates, that condition fails}\DIFdelend \DIFaddbegin \DIFadd{because they differ by ownership, it finds an ownership effect that prices do not show. Fourth, dates get the frequency of price changes nearly right for the whole list but overstate it for any single price}\DIFaddend .
+
+\section{\DIFdelbegin \DIFdel{Data }\DIFdelend \DIFaddbegin \DIFadd{Materials }\DIFaddend and \DIFdelbegin \DIFdel{measurement}\DIFdelend \DIFaddbegin \DIFadd{methods}\DIFaddend }\DIFaddbegin \label{sec:data}
+\DIFaddend The Funeral Consumers Alliance of Central Texas (FCACTX) \DIFdelbegin \DIFdel{publishes an annual price survey of funeral establishments }\DIFdelend \DIFaddbegin \DIFadd{surveys every funeral establishment }\DIFaddend in the five-county Greater Austin area \DIFaddbegin \DIFadd{each winter}\DIFaddend , reporting each \DIFdelbegin \DIFdel{establishment}\DIFdelend \DIFaddbegin \DIFadd{one}\DIFaddend 's GPL effective date and standardized prices. The 2013--2024 \DIFdelbegin \DIFdel{waves }\DIFdelend \DIFaddbegin \DIFadd{surveys }\DIFaddend contain 622 \DIFdelbegin \DIFdel{establishment-year }\DIFdelend records for 71 establishments, linked by telephone number.
+
+I \DIFdelbegin \DIFdel{track three headline pricesseparately: direct cremation , immediate burial including the provider 's }\DIFdelend \DIFaddbegin \DIFadd{use three prices. The basic-services fee is a single GPL line. Direct cremation and immediate burial are bundles that FCACTX builds from provider documents. Cremation includes a crematory fee that some providers list separately. Burial includes the }\DIFaddend least expensive casket, \DIFdelbegin \DIFdel{and the non-declinable basic-services fee.
+}\DIFdelend \DIFaddbegin \DIFadd{which through 2020 came from a separately dated Casket Price List.
+}
+
+\DIFaddend An interval is \DIFdelbegin \DIFdel{an establishment observed in }\DIFdelend \DIFaddbegin \DIFadd{one establishment in two }\DIFaddend consecutive annual surveys\DIFdelbegin \DIFdel{with a reported date at both ends and at least two headline prices comparable at both ends}\DIFdelend \DIFaddbegin \DIFadd{. A date change, $D$, equals one if the reported date differs}\DIFaddend . Repricing, $R$, equals one if a \DIFdelbegin \DIFdel{comparable }\DIFdelend price changes by more than \$\DIFaddbegin \DIFadd{5. This threshold removes only 3 of 455 nonzero changes, whereas a }\DIFaddend 5\DIFdelbegin \DIFdel{; a date change, $D$,equals one if the reported effective date differs.
+The }\DIFdelend \DIFaddbegin \DIFadd{\% threshold would ignore a \$100 increase on a \$2,500 price.
+}
+
+\DIFadd{The main }\DIFaddend sample has 348 intervals from 53 establishments \DIFdelbegin \DIFdel{.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{All 45 intervals initially flagged as }\DIFdelend \DIFaddbegin \DIFadd{with a date and at least two prices at both ends. Of the 622 records, 95 have no date. Burial and the fee are missing more often (28\% and 30\% of records) than cremation (21\%), mostly in undated records or because the service is not offered. The 18 excluded establishments are mostly short-lived, and 10 offer only cremation. All }\DIFaddend same-date repricing \DIFdelbegin \DIFdel{were re-read }\DIFdelend \DIFaddbegin \DIFadd{flags were checked }\DIFaddend against the survey pages \DIFdelbegin \DIFdel{, removing five false flags, and a random recheck of final flags was added }\DIFdelend (online appendix).
+\DIFdelbegin \DIFdel{The date studied is the effective date as the survey records it. FCACTX constructs the two bundle prices from provider documents, so they can include components priced outside the GPL, such as the casket in the burial measure.
+}\DIFdelend 
+
+\section{Results}\DIFaddbegin \label{sec:results}
+\DIFaddend \subsection{\DIFdelbegin \DIFdel{How well does the }\DIFdelend \DIFaddbegin \DIFadd{The }\DIFaddend date \DIFdelbegin \DIFdel{measure repricing?}\DIFdelend \DIFaddbegin \DIFadd{tracks the GPL line it governs}\DIFaddend }
+Prices changed in 197 of 226 \DIFdelbegin \DIFdel{new-date intervals }\DIFdelend \DIFaddbegin \DIFadd{intervals with a new date }\DIFaddend (87.2\%) and \DIFaddbegin \DIFadd{in }\DIFaddend 40 of 122 \DIFdelbegin \DIFdel{unchanged-date intervals }\DIFdelend \DIFaddbegin \DIFadd{with an unchanged date }\DIFaddend (32.8\%; Table~\DIFdelbegin \DIFdel{\ref{tab:signal}, first row). Treating repricing as the truth, the date has sensitivity }\DIFdelend \DIFaddbegin \DIFadd{\ref{tab:measures}). I call the difference between these two shares the gap. Sensitivity, the share of intervals with a price change that have a new date, is }\DIFaddend 0.831\DIFdelbegin \DIFdel{(197 of 237 repricing intervals flagged) and specificity }\DIFdelend \DIFaddbegin \DIFadd{. Specificity, the share of intervals without a price change that keep the old date, is }\DIFaddend 0.739\DIFdelbegin \DIFdel{(82 of 111 stable intervals unflagged). In linear probability models of $R$ on $D$, the coefficient is 0.529 (0.063) with year effects and 0.557 (0.075) with establishment and year effects (establishment-clustered standard errors; wild-cluster bootstrap $p<0.001$). }\DIFdelend \DIFaddbegin \DIFadd{. Their sum minus one, $J=0.570$, is how much a price change raises the probability of a new date.
+}\DIFaddend 
+
+\DIFaddbegin \DIFadd{The date almost never misses a fee change. Only 2 of 100 fee changes came with an unchanged date, against 22 of 181 burial changes and 28 of 193 cremation changes. The fee's specificity is low (0.493) because a new list usually changes another line. Cremation or burial changed in 75\% of the intervals with a new date and an unchanged fee. }\DIFaddend The missed changes are \DIFdelbegin \DIFdel{not rounding: the 40 same-date repricing intervals contain 49 changed prices }\DIFdelend \DIFaddbegin \DIFadd{large, }\DIFaddend with a median \DIFdelbegin \DIFdel{absolute change }\DIFdelend of \$150\DIFdelbegin \DIFdel{(7.3\%), and in 32 of the 40 the largest change is at least \$100. }\DIFdelend \DIFaddbegin \DIFadd{, so they are not rounding.
+}
+
+\DIFadd{The burial misses look like survey construction. Thirteen of the 22 are up-and-down swings in which the price returns to an earlier level. Of the 12 in 2014--2020 with a printed casket-list date at both ends, only 2 came with a new casket-list date. The cremation misses look like repricing, possibly of a crematory fee outside the GPL. Twenty of the 26 in the main sample are increases.
+}
+
+\subsection{\DIFadd{The gap is not survey noise}}
+\DIFaddend The gap survives \DIFaddbegin \DIFadd{four checks (online appendix). First, }\DIFaddend requiring all three prices \DIFdelbegin \DIFdel{(}\DIFdelend \DIFaddbegin \DIFadd{at both ends of the interval, so that every interval uses the same measure, leaves }\DIFaddend 87.4\% \DIFdelbegin \DIFdel{versus }\DIFdelend \DIFaddbegin \DIFadd{against }\DIFaddend 34.0\%\DIFdelbegin \DIFdel{), dropping the burial measure (75.4\% versus 22.9\%), and a worst-case assignment of missing price outcomes, which }\DIFdelend \DIFaddbegin \DIFadd{. Second, dropping reversals, changes in which the price returns to its earlier level the next year as a recording error would, leaves 85.8\% against 28.7\%. Third, thresholds of \$25, 2.5\% or 5\% give $J$ between 0.46 and 0.55. Fourth, a bound that treats every missing outcome as no change in new-date intervals and as a change in same-date intervals }\DIFaddend leaves a gap of \DIFdelbegin \DIFdel{26.4 percentage points(online appendix).
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{Could the same-date changes be survey noise? They are more often decreases than new-date changes (18 of 49 versus 55 of 403) and more often reversed the next year (6 of 40 versus 12 of 315). Both patterns come mainly from the burial measure, whose casket price comes from a separately dated list: 12 of its 22 same-date changes are decreases and 5 of 19 reverse. Same-date changes in direct cremation look like repricing (20 of 26 are increases and 1 of 20 reverses) , and the basic-services fee, a single GPL line, changes under an unchanged date in only 2 of 112 links. Dropping every change that reverses leaves 85.8\% versus 28.7\% ($J=0.578$). Whether a list was edited without being re-dated or separately priced components changed, the recorded date misstates when the prices consumers compare changed}\DIFdelend \DIFaddbegin \DIFadd{26 points. Adding the 50 dated intervals with only one price lowers $J$ to 0.46, partly because a new date may reflect a change in an unobserved line. $J$ was higher in 2020--2024 (0.68) than in 2014--2019 (0.49), mainly because fewer new dates came without a price change, but the difference is imprecise}\DIFaddend .
+
+\subsection{What the error does to regressions}
+\DIFdelbegin \DIFdel{Suppose a researcher observes $D$ rather than }\DIFdelend \DIFaddbegin \DIFadd{As a regression outcome, the date is a misclassified version of }\DIFaddend $R$\DIFdelbegin \DIFdel{and regresses it on covariates $X$}\DIFdelend \DIFaddbegin \DIFadd{. Unlike classical error in a continuous outcome, which only adds noise, misclassification of a binary outcome biases coefficients toward zero \mbox{%DIFAUXCMD
+\citep{hausman_abrevaya_scottmorton_1998}}\hskip0pt%DIFAUXCMD
+}\DIFaddend . If the \DIFdelbegin \DIFdel{date's }\DIFdelend error rates do not depend on \DIFaddbegin \DIFadd{the covariates }\DIFaddend $X$, then
+\DIFdelbegin \begin{displaymath}
+\DIFdel{E}[\DIFdel{D\mid X}] \DIFdel{= (1-\text{spec}) + J\,E}[\DIFdel{R\mid X}]\DIFdel{, \qquad J = \text{sens}+\text{spec}-1,
+}\end{displaymath}%DIFAUXCMD
+\DIFdelend \DIFaddbegin \begin{equation}\DIFadd{\label{eq:j}
+E}[\DIFadd{D\mid X}] \DIFadd{= (1-\text{spec}) + J\,E}[\DIFadd{R\mid X}]\DIFadd{,
+}\end{equation}\DIFaddend 
+so every linear-probability coefficient \DIFdelbegin \DIFdel{is scaled by }\DIFdelend \DIFaddbegin \DIFadd{shrinks by the factor }\DIFaddend $J$\DIFdelbegin \DIFdel{\mbox{%DIFAUXCMD
+\citep{hausman_abrevaya_scottmorton_1998}}\hskip0pt%DIFAUXCMD
+. In Austin $J=0.570$ (block-bootstrap 95\% interval 0.454--0.681), so a }\DIFdelend \DIFaddbegin \DIFadd{. A }\DIFaddend date-based study \DIFaddbegin \DIFadd{then }\DIFaddend recovers 57\% of a true effect \DIFdelbegin \DIFdel{.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdel{The condition fails by construction for covariates computed from the dates, such as prior list age, the natural state variable in a hazard model of repricing (Table~\ref{tab:age}). With establishment and year effects, }\DIFdelend \DIFaddbegin \DIFadd{(95\% interval 45--68\%). Used as }\DIFaddend a \DIFdelbegin \DIFdel{year of list age }\DIFdelend \DIFaddbegin \DIFadd{regressor in place of $R$, the date shrinks the coefficient instead by $P(R{=}1\mid D{=}1)-P(R{=}1\mid D{=}0)=0.544$, the amount by which a new date }\DIFaddend raises the probability of a \DIFdelbegin \DIFdel{date change by 0.088 }\DIFdelend \DIFaddbegin \DIFadd{price change }\DIFaddend (\DIFdelbegin \DIFdel{0.038) and of a price change by 0.045 (0.022).
+Nondifferential error would imply a date coefficient of 0.025 ($J\times0.045$), and the block-bootstrap intervalfor the difference (0.006--0.138)excludes zero.
+Without establishment effects, the date coefficient reverses sign ($-0.076$), the price coefficient is near zero ($-0.008$), and age predicts a date change even holding the price change fixed ($-0.072$, wild $p=0.016$). }\DIFdelend \DIFaddbegin \DIFadd{0.53 with year effects; \mbox{%DIFAUXCMD
+\citealp{aigner_1973}}\hskip0pt%DIFAUXCMD
+).
+}\DIFaddend 
+
+\DIFdelbegin \DIFdel{These date coefficients are largely mechanical. List age resets whenever }\DIFdelend \DIFaddbegin \DIFadd{Neither correction holds when the error rates depend on $X$; the bias then has a part of its own, which can take either sign. Ownership is an example (Table~\ref{tab:ownership}). Independents more often keep an old date when prices change; multi-location owners more often issue a new date when prices do not. With year effects, a date-based regression finds that multi-location homes reprice 16 points more often than independents; prices show a difference of 0.5 points. The one national chain in the sample, whose seven homes issued a new date in every interval, drives the result. The 16 establishments with same-date repricing are mostly independents that rarely re-date (online appendix).
+}
+
+\DIFadd{List age, the time since the date last changed, is a regressor built from the outcome. Hazard models of price setting use it to measure duration dependence \mbox{%DIFAUXCMD
+\citep{klenow_kryvtsov_2008}}\hskip0pt%DIFAUXCMD
+. Because list age resets when }\DIFaddend the date changes, \DIFdelbegin \DIFdel{so with }\DIFdelend \DIFaddbegin \DIFadd{a run of unchanged dates in a panel of }\DIFaddend about seven intervals \DIFdelbegin \DIFdel{per establishmentthe within estimate inherits a \mbox{%DIFAUXCMD
+\citet{nickell_1981}}\hskip0pt%DIFAUXCMD
+-type bias, while the pooled estimate }\DIFdelend \DIFaddbegin \DIFadd{leaves an establishment's remaining changes for later, so the within estimator finds duration dependence where there is none \mbox{%DIFAUXCMD
+\citep{nickell_1981}}\hskip0pt%DIFAUXCMD
+. The pooled estimator }\DIFaddend mixes providers that rarely re-date\DIFaddbegin \DIFadd{, whose lists are old, }\DIFaddend with providers that re-date often\DIFdelbegin \DIFdel{. A simulated constant hazard, with no duration dependence, on Austin's panel dimensions yields within coefficients of 0.063--0.091 and pooled coefficients of $-0.101$ to 0.003 }\DIFdelend \DIFaddbegin \DIFadd{, so old lists predict fewer changes even when no provider's hazard depends on age \mbox{%DIFAUXCMD
+\citep{alvarez_burriel_hernando_2005}}\hskip0pt%DIFAUXCMD
+. These biases come from the estimator and the short panel, not from date error. In simulations with a constant hazard, the within coefficient of the date change on list age is 0.06 to 0.09 when the date is measured perfectly and 0.08 to 0.09 when it misclassifies repricing at Austin's rates; Austin's is 0.088 }\DIFaddend (online appendix). Date-based hazard regressions can \DIFdelbegin \DIFdel{therefore report duration dependence , of either sign, that the date itself produces. }\DIFdelend \DIFaddbegin \DIFadd{thus show duration dependence that does not exist.
+}\DIFaddend 
+
+\DIFdelbegin \subsection{\DIFdel{A second market}}
+%DIFAUXCMD
+\addtocounter{subsection}{-1}%DIFAUXCMD
+\DIFdel{In Kansas City, the Funeral Consumers Alliance of Greater Kansas City publishes }\DIFdelend \DIFaddbegin \subsection{\DIFadd{Frequency and timing}}
+\DIFadd{The date does better on frequency than on timing. It missed 40 price changes and added 29 new dates without one, so its timing is wrong in 69 of 348 intervals. The two errors nearly offset, and the date changed in 226 intervals against 237 for prices. The implied mean time between changes is 0.95 years from dates and 0.88 from prices, so dates slightly overstate the rigidity of the whole list. They understate the rigidity of any single price, because the date moves when any line moves. The fee changed in 31\% of intervals, but the date changed in 65\%. Kansas City is a consistency check with }\DIFaddend month-level \DIFdelbegin \DIFdel{GPL datesand prices at }\DIFdelend \DIFaddbegin \DIFadd{dates, }\DIFaddend two- and three-year intervals\DIFdelbegin \DIFdel{\mbox{%DIFAUXCMD
+\citep{fcagkc2018,fcagkc2020,fcagkc2023}}\hskip0pt%DIFAUXCMD
+. For direct cremation, excluding records marked as carried forward, a new GPL month again accompanies repricing far more often (62.7\% and 79.4\%) than an unchanged month (4.5\% and 14.3\%, from }\DIFdelend \DIFaddbegin \DIFadd{, and }\DIFaddend only 22 and 7 intervals \DIFdelbegin \DIFdel{), but new dates without a changed price are common, so }\DIFdelend \DIFaddbegin \DIFadd{with an unchanged month \mbox{%DIFAUXCMD
+\citep{fcagkc2018,fcagkc2020,fcagkc2023}}\hskip0pt%DIFAUXCMD
+. There, }\DIFaddend $J$ \DIFdelbegin \DIFdel{is 0.462 and 0.282. }\DIFdelend \DIFaddbegin \DIFadd{for direct cremation is 0.46 and 0.28, close to }\DIFaddend Austin's \DIFdelbegin \DIFdel{direct-cremation }\DIFdelend two-year \DIFdelbegin \DIFdel{links give $J=0.303$, inside that range, against 0.570 for annual links on any of the three prices (Table~\ref{tab:signal}).
+The attenuation factor depends on the price measure and interval and must be estimated for the data at hand.
+}\DIFdelend \DIFaddbegin \DIFadd{value of 0.30 (online appendix).
+}\DIFaddend 
+
+\section{\DIFdelbegin \DIFdel{Conclusion}\DIFdelend \DIFaddbegin \DIFadd{Discussion}\DIFaddend }\DIFdelbegin \DIFdel{A disclosed effective date is a useful but imperfect record of repricing. In Greater Austin it gets the frequency of price changes nearly right and the timing wrong in one interval in five, including changes of \$100 or more.
+It is most reliable for a single GPL line (an unchanged date accompanied an unchanged basic-services fee in 110 of 112 links) and least reliable for the arrangement pricesconsumers compare. Studies that must rely on dates should estimate sensitivityand specificity for their own }\DIFdelend \DIFaddbegin \label{sec:discussion}
+\DIFadd{The effective date on a funeral-home price list records changes in the GPL line it governs but misses more changes in the bundle prices that consumers compare. For burial, most misses come from survey construction. Researchers who use GPL lines therefore face a small problem, and those who use survey bundles a larger one. Without the original price lists, I cannot tell whether the remaining cremation misses come from the GPL or from a crematory fee outside it.
+}
+
+\DIFadd{The factor $J=0.57$ is specific to Austin, these prices and annual intervals. Researchers can check their own case. First, find a subsample with both dates and prices. Second, compute sensitivity, specificity and $J$ for their price }\DIFaddend measure and interval\DIFdelbegin \DIFdel{, and rescale by }\DIFdelend \DIFaddbegin \DIFadd{. Third, check whether the error rates differ with their main regressors, such as ownership, size, competition or time; if they do, }\DIFaddend $J$ \DIFdelbegin \DIFdel{only for regressorsunrelated to the date's errors. For disclosure policy, the FTC's consideration of online price-list posting \mbox{%DIFAUXCMD
+\citep{ftc_anpr_2022} }\hskip0pt%DIFAUXCMD
+raises the value of dates that track prices}\DIFdelend \DIFaddbegin \DIFadd{cannot correct the estimates. The same checks apply to other dated price documents, such as catalogs and menus}\DIFaddend .
+
+\DIFdelbegin %DIFDELCMD < \begin{table}[t]
+%DIFDELCMD < \centering\footnotesize
+%DIFDELCMD < \caption{Effective-date changes and observed repricing.}\label{tab:signal}
+%DIFDELCMD < \setlength{\tabcolsep}{2.5pt}\scriptsize
+%DIFDELCMD < \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccccc@{}}
+%DIFDELCMD < \toprule
+%DIFDELCMD <  & Gap & & \multicolumn{2}{c}{Repriced/intervals (\%)} & & & \\
+%DIFDELCMD < \cmidrule(lr){4-5}
+%DIFDELCMD < Market, price measure & (yrs) & $N$ & New date & Same date & Sens. & Spec. & $J$ \\
+%DIFDELCMD < \midrule
+%DIFDELCMD < Austin, any of three & 1 & 348 & 197/226 (87.2) & 40/122 (32.8) & 0.831 & 0.739 & 0.570 \\
+%DIFDELCMD < Austin, any of three & 2 & 325 & 255/271 (94.1) & 20/54 (37.0) & 0.927 & 0.680 & 0.607 \\
+%DIFDELCMD < Austin, cremation & 2 & 355 & 233/299 (77.9) & 17/56 (30.4) & 0.932 & 0.371 & 0.303 \\
+%DIFDELCMD < Kansas City, cremation, 2018--20$^{a}$ & 2 & 81 & 37/59 (62.7) & 1/22 (4.5) & 0.974 & 0.488 & 0.462 \\
+%DIFDELCMD < Kansas City, cremation, 2020--23$^{a}$ & 3 & 75 & 54/68 (79.4) & 1/7 (14.3) & 0.982 & 0.300 & 0.282 \\
+%DIFDELCMD < \bottomrule
+%DIFDELCMD < \end{tabular*}
+%DIFDELCMD < \begin{minipage}{\textwidth}\vspace{3pt}\scriptsize
+%DIFDELCMD < Notes: Repricing: a comparable price changes by more than \$5. Sens.\ (Spec.): share of repricing (stable) intervals with a new (unchanged) date; $J$ = Sens.\ + Spec.\ $-$ 1. ``Any of three'': direct cremation, burial incl.~casket, or basic-services fee, at least two comparable. $^{a}$Month-level dates; carried-forward records excluded.
+%DIFDELCMD < \end{minipage}
+%DIFDELCMD < \end{table}
+%DIFDELCMD < 
+
+%DIFDELCMD < \begin{table}[t]
+%DIFDELCMD < \centering\footnotesize
+%DIFDELCMD < \caption{Prior price-list age and the two measures of repricing, Greater Austin.}\label{tab:age}
+%DIFDELCMD < \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccc@{}}
+%DIFDELCMD < \toprule
+%DIFDELCMD < Outcome: & Date change & Price change & Date change & Price change \\
+%DIFDELCMD < Also controls for: & -- & -- & Price change & Date change \\
+%DIFDELCMD <  & (1) & (2) & (3) & (4) \\
+%DIFDELCMD < \midrule
+%DIFDELCMD < \multicolumn{5}{@{}l}{\emph{Establishment and year effects}}\\
+%DIFDELCMD < Prior list age (years) & 0.088 & 0.045 & 0.065 & $-$0.005 \\
+%DIFDELCMD <  & (0.038) & (0.022) & (0.037) & (0.027) \\
+%DIFDELCMD <  & [0.016] & [0.062] & [0.096] & [0.869] \\[2pt]
+%DIFDELCMD < \multicolumn{5}{@{}l}{\emph{Year effects only}}\\
+%DIFDELCMD < Prior list age (years) & $-$0.076 & $-$0.008 & $-$0.072 & 0.034 \\
+%DIFDELCMD <  & (0.022) & (0.018) & (0.021) & (0.017) \\
+%DIFDELCMD <  & [0.006] & [0.673] & [0.016] & [0.099] \\[2pt]
+%DIFDELCMD < \bottomrule
+%DIFDELCMD < \end{tabular*}
+%DIFDELCMD < \begin{minipage}{\textwidth}\vspace{3pt}\scriptsize
+%DIFDELCMD < Notes: Linear probability models; 348 intervals, 53 establishments. Clustered standard errors in parentheses; wild-cluster bootstrap $p$-values (4,999 draws) in brackets. Under nondifferential date error, column (3) is zero and column (1) equals $J\times$ column (2); column (4) conditions on an outcome.
+%DIFDELCMD < \end{minipage}
+%DIFDELCMD < \end{table}
+%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend %DIF >  ---------------------------------------------------------------- end matter (statements verbatim from the submitted manuscript)
+\section*{Data availability statement}
+\DIFaddbegin 
+
+\DIFaddend The data and code that reproduce every table and number are publicly available in a repository (link withheld for anonymous review; it is given on the title page). FCACTX permits public redistribution; FCA-GKC has authorized publication and redistribution.
+
+
+\section*{Disclosure statement}
+No potential conflict of interest was reported by the author.
+
+\section*{Funding}
+This research received no specific grant from any funding agency.
+
+\section*{Use of generative AI}
+The author used Claude (Anthropic) to draft and edit the text. The author reviewed and edited all output and takes full responsibility for the content.
+
+\bibliographystyle{plainnat}
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\DIFdelbegin \bibitem[{Federal Trade Commission}(2022)]{ftc_anpr_2022}
+%DIFDELCMD < {%%%
+\DIFdel{Federal Trade Commission}%DIFDELCMD < }%%%
+\DIFdelend \DIFaddbegin \bibitem[Aigner(1973)]{aigner_1973}
+\DIFadd{Dennis~J. Aigner}\DIFaddend .
+\newblock \DIFdelbegin %DIFDELCMD < {%%%
+\DIFdel{Funeral Industry Practices Rule}%DIFDELCMD < }%%%
+\DIFdel{: Advance notice of
+  proposed
+  rulemaking}\DIFdelend \DIFaddbegin \DIFadd{Regression with a binary independent variable subject to errors of
+  observation}\DIFaddend .
+\newblock \DIFdelbegin \DIFdel{Federal Register, 87 FR 66096--66116,
+  2022.
+}%DIFDELCMD < \newblock %%%
+\DIFdel{URL
+  }%DIFDELCMD < \url{https://www.govinfo.gov/content/pkg/FR-2022-11-02/pdf/2022-23832.pdf}%%%
+\DIFdel{. }\DIFdelend \DIFaddbegin \emph{\DIFadd{Journal of Econometrics}}\DIFadd{, 1}\penalty0 \DIFadd{(1):}\penalty0 \DIFadd{49--59,
+  1973.
+}\DIFaddend \newblock \DIFaddbegin \doi{10.1016/0304-4076(73)90005-5}\DIFadd{.
+}
+
+\bibitem[{\'A}lvarez et~al.(2005){\'A}lvarez, Burriel, and
+  Hernando]{alvarez_burriel_hernando_2005}
+\DIFadd{Luis~J. }\DIFaddend {\DIFdelbegin \DIFdel{N}\DIFdelend \DIFaddbegin \DIFadd{\'A}\DIFaddend }\DIFdelbegin \DIFdel{ovember 2, 2022.
+}\DIFdelend \DIFaddbegin \DIFadd{lvarez, Pablo Burriel, and Ignacio Hernando.
+}\newblock \DIFadd{Do decreasing hazard functions for price changes make any sense?
+}\newblock \DIFadd{Working Paper 461, European Central Bank, 2005.
+}\DIFaddend 
+
+\bibitem[{Federal Trade Commission}(2025)]{ftc_funeral_rule_guide}
+{Federal Trade Commission}.
+\newblock Complying with the {Funeral Rule}.
+\newblock Business Guidance, 2025.
+\newblock URL
+  \url{https://www.ftc.gov/business-guidance/resources/complying-funeral-rule}.
+\newblock Accessed September 7, 2026.
+
+\DIFdelbegin \bibitem[Fisher and Konieczny(2000)]{fisher_konieczny_2000}
+\DIFdel{Timothy C.~G. Fisher and Jerzy~D. Konieczny.
+}%DIFDELCMD < \newblock %%%
+\DIFdel{Synchronization of price changes by multiproduct firms: Evidence from
+  }%DIFDELCMD < {%%%
+\DIFdel{Canadian}%DIFDELCMD < } %%%
+\DIFdel{newspaper prices.
+}%DIFDELCMD < \newblock %%%
+\emph{\DIFdel{Economics Letters}}%DIFAUXCMD
+\DIFdel{, 68}%DIFDELCMD < \penalty0 %%%
+\DIFdel{(3):}%DIFDELCMD < \penalty0 %%%
+\DIFdel{271--277, 2000.
+}%DIFDELCMD < \newblock \doi{10.1016/S0165-1765(00)00231-7}%%%
+\DIFdel{.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \bibitem[{Funeral Consumers Alliance of Greater Kansas City}(2018)]{fcagkc2018}
+{Funeral Consumers Alliance of Greater Kansas City}.
+\newblock {2018 Area Survey of Funeral Home Prices}, 2018.
+\newblock Published funeral-home price survey.
+
+\bibitem[{Funeral Consumers Alliance of Greater Kansas City}(2020)]{fcagkc2020}
+{Funeral Consumers Alliance of Greater Kansas City}.
+\newblock {2020 Area Survey of Funeral Home Prices}, 2020.
+\newblock Published funeral-home price survey.
+
+\bibitem[{Funeral Consumers Alliance of Greater Kansas City}(2023)]{fcagkc2023}
+{Funeral Consumers Alliance of Greater Kansas City}.
+\newblock {2023 Funeral Price Survey}, 2023.
+\newblock Published funeral-home price survey.
+
+\DIFdelbegin \bibitem[{Funeral Consumers Alliance of the Finger Lakes}(2025)]{fcafl2025}
+%DIFDELCMD < {%%%
+\DIFdel{Funeral Consumers Alliance of the Finger Lakes}%DIFDELCMD < }%%%
+\DIFdel{.
+}%DIFDELCMD < \newblock {%%%
+\DIFdel{Funeral Price Survey 2025}%DIFDELCMD < }%%%
+\DIFdel{, 2025.
+}%DIFDELCMD < \newblock %%%
+\DIFdel{Published funeral-home price survey, released April 2025.
+}%DIFDELCMD < 
+
+%DIFDELCMD < %%%
+\DIFdelend \bibitem[Hausman et~al.(1998)Hausman, Abrevaya, and
+  Scott-Morton]{hausman_abrevaya_scottmorton_1998}
+Jerry~A. Hausman, Jason Abrevaya, and Fiona~M. Scott-Morton.
+\newblock Misclassification of the dependent variable in a discrete-response
+  setting.
+\newblock \emph{Journal of Econometrics}, 87\penalty0 (2):\penalty0 239--269,
+  1998.
+\newblock \doi{10.1016/S0304-4076(98)00015-3}.
+
+\bibitem[Kashyap(1995)]{kashyap_1995}
+Anil~K. Kashyap.
+\newblock Sticky prices: New evidence from retail catalogs.
+\newblock \emph{Quarterly Journal of Economics}, 110\penalty0 (1):\penalty0
+  245--274, 1995.
+\newblock \doi{10.2307/2118517}.
+
+\DIFaddbegin \bibitem[Klenow and Kryvtsov(2008)]{klenow_kryvtsov_2008}
+\DIFadd{Peter~J. Klenow and Oleksiy Kryvtsov.
+}\newblock \DIFadd{State-dependent or time-dependent pricing: Does it matter for recent
+  }{\DIFadd{U.S.}} \DIFadd{inflation?
+}\newblock \emph{\DIFadd{Quarterly Journal of Economics}}\DIFadd{, 123}\penalty0 \DIFadd{(3):}\penalty0
+  \DIFadd{863--904, 2008.
+}\newblock \doi{10.1162/qjec.2008.123.3.863}\DIFadd{.
+}
+
+\DIFaddend \bibitem[Nakamura and Steinsson(2008)]{nakamura_steinsson_2008}
+Emi Nakamura and Jon Steinsson.
+\newblock Five facts about prices: A reevaluation of menu cost models.
+\newblock \emph{Quarterly Journal of Economics}, 123\penalty0 (4):\penalty0
+  1415--1464, 2008.
+\newblock \doi{10.1162/qjec.2008.123.4.1415}.
+
+\bibitem[Nickell(1981)]{nickell_1981}
+Stephen Nickell.
+\newblock Biases in dynamic models with fixed effects.
+\newblock \emph{Econometrica}, 49\penalty0 (6):\penalty0 1417--1426, 1981.
+\newblock \doi{10.2307/1911408}.
+
+\end{thebibliography}
+\DIFaddbegin 
+
+
+%DIF >  ---------------------------------------------------------------- tables, each on its own page
+\clearpage
+\begin{table}[H]\centering\small
+\caption{Effective-date changes and repricing by price, Greater Austin, annual intervals.}\label{tab:measures}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}\toprule
+ & & \multicolumn{2}{c}{Repriced/intervals (\%)} & & & \\\cmidrule(lr){3-4}
+Price & $N$ & New date & Same date & Sens. & Spec. & $J$ \\\midrule
+Any of the three (main sample) & 348 & 197/226 (87.2) & 40/122 (32.8) & 0.831 & 0.739 & 0.570 [0.45, 0.68] \\
+Direct cremation & 379 & 165/252 (65.5) & 28/127 (22.0) & 0.855 & 0.532 & 0.387 [0.29, 0.48] \\
+Burial incl.\ casket & 341 & 159/222 (71.6) & 22/119 (18.5) & 0.878 & 0.606 & 0.485 [0.38, 0.59] \\
+Basic-services fee & 323 & 98/211 (46.4) & 2/112 (1.8) & 0.980 & 0.493 & 0.473 [0.38, 0.57] \\
+\bottomrule\end{tabular*}
+\begin{minipage}{\textwidth}\vspace{4pt}\footnotesize Notes: Single-price rows use every interval with that price at both ends. Repricing: a change of more than \$5. Sens.\ (Spec.): share of intervals with (without) repricing that have a new (unchanged) date; $J=$ Sens.\ + Spec.\ $-1$, with 95\% establishment-bootstrap intervals.\end{minipage}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering\small
+\caption{Ownership and the two measures of repricing, Greater Austin.}\label{tab:ownership}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcc@{}}\toprule
+ & Independent & Multi-location \\\midrule
+Establishments (intervals) & 31 (239) & 22 (109) \\
+New date (\%) & 59.8 & 76.1 \\
+Price change (\%) & 67.8 & 68.8 \\
+Price changes with unchanged date (\%) & 21.0 & 8.0 \\
+Stable intervals with new date (\%) & 19.5 & 41.2 \\\midrule
+ & Date change & Price change \\\midrule
+Multi-location owner & 0.158 (0.073) [0.041] & 0.005 (0.059) [0.933] \\
+\bottomrule\end{tabular*}
+\begin{minipage}{\textwidth}\vspace{4pt}\footnotesize Notes: Main sample of 348 intervals. Multi-location: the owner holds two or more surveyed homes, including the seven homes of one national chain. Bottom row: linear probability models with year effects; clustered standard errors in parentheses; wild-cluster bootstrap $p$-values in brackets. If the date's errors did not depend on ownership, the date coefficient would be $J$ times the price coefficient, 0.003; the 95\% bootstrap interval for the difference is 0.042--0.273.\end{minipage}
+\end{table}
+\DIFaddend 
+
+
+
+\clearpage\begingroup\color{red}\setcounter{table}{0}\renewcommand{\thetable}{\arabic{table} of the submitted version (deleted)}
+\begin{table}[t]
+\centering\footnotesize
+\caption{Effective-date changes and observed repricing.}\label{tab:signal}
+\setlength{\tabcolsep}{2.5pt}\scriptsize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+ & Gap & & \multicolumn{2}{c}{Repriced/intervals (\%)} & & & \\
+\cmidrule(lr){4-5}
+Market, price measure & (yrs) & $N$ & New date & Same date & Sens. & Spec. & $J$ \\
+\midrule
+Austin, any of three & 1 & 348 & 197/226 (87.2) & 40/122 (32.8) & 0.831 & 0.739 & 0.570 \\
+Austin, any of three & 2 & 325 & 255/271 (94.1) & 20/54 (37.0) & 0.927 & 0.680 & 0.607 \\
+Austin, cremation & 2 & 355 & 233/299 (77.9) & 17/56 (30.4) & 0.932 & 0.371 & 0.303 \\
+Kansas City, cremation, 2018--20$^{a}$ & 2 & 81 & 37/59 (62.7) & 1/22 (4.5) & 0.974 & 0.488 & 0.462 \\
+Kansas City, cremation, 2020--23$^{a}$ & 3 & 75 & 54/68 (79.4) & 1/7 (14.3) & 0.982 & 0.300 & 0.282 \\
+\bottomrule
+\end{tabular*}
+\begin{minipage}{\textwidth}\vspace{3pt}\scriptsize
+Notes: Repricing: a comparable price changes by more than \$5. Sens.\ (Spec.): share of repricing (stable) intervals with a new (unchanged) date; $J$ = Sens.\ + Spec.\ $-$ 1. ``Any of three'': direct cremation, burial incl.~casket, or basic-services fee, at least two comparable. $^{a}$Month-level dates; carried-forward records excluded.
+\end{minipage}
+\end{table}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Prior price-list age and the two measures of repricing, Greater Austin.}\label{tab:age}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Outcome: & Date change & Price change & Date change & Price change \\
+Also controls for: & -- & -- & Price change & Date change \\
+ & (1) & (2) & (3) & (4) \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Establishment and year effects}}\\
+Prior list age (years) & 0.088 & 0.045 & 0.065 & $-$0.005 \\
+ & (0.038) & (0.022) & (0.037) & (0.027) \\
+ & [0.016] & [0.062] & [0.096] & [0.869] \\[2pt]
+\multicolumn{5}{@{}l}{\emph{Year effects only}}\\
+Prior list age (years) & $-$0.076 & $-$0.008 & $-$0.072 & 0.034 \\
+ & (0.022) & (0.018) & (0.021) & (0.017) \\
+ & [0.006] & [0.673] & [0.016] & [0.099] \\[2pt]
+\bottomrule
+\end{tabular*}
+\begin{minipage}{\textwidth}\vspace{3pt}\scriptsize
+Notes: Linear probability models; 348 intervals, 53 establishments. Clustered standard errors in parentheses; wild-cluster bootstrap $p$-values (4,999 draws) in brackets. Under nondifferential date error, column (3) is zero and column (1) equals $J\times$ column (2); column (4) conditions on an outcome.
+\end{minipage}
+\end{table}
+
+\endgroup
+\end{document}

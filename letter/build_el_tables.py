@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the two Economics Letters exhibits from el_analysis.py outputs (and wa_output if present)."""
+"""Build the paper's two tables from el_analysis.py and el_appendix.py outputs."""
 import json
 from pathlib import Path
 import pandas as pd
@@ -37,7 +37,7 @@ Market, price measure & (yrs) & $N$ & New date & Same date & Sens. & Spec. & $J$
 \bottomrule
 \end{tabular*}
 \begin{minipage}{\textwidth}\vspace{3pt}\scriptsize
-Notes: Repricing: a comparable price changes by more than \$5. Sens.: share of repricing intervals with a new date; Spec.: share of stable intervals with an unchanged date; $J$ = Sens. + Spec. $-$ 1. ``Any of three'': direct cremation, immediate burial incl.~casket, or basic-services fee; at least two comparable. Cremation rows use all links at which direct cremation is comparable. $^{a}$Month-level dates from published survey tables; carried-forward records excluded.
+Notes: Repricing: a comparable price changes by more than \$5. Sens.\ (Spec.): share of repricing (stable) intervals with a new (unchanged) date; $J$ = Sens.\ + Spec.\ $-$ 1. ``Any of three'': direct cremation, burial incl.~casket, or basic-services fee, at least two comparable. $^{a}$Month-level dates; carried-forward records excluded.
 \end{minipage}
 \end{table}
 """
@@ -69,7 +69,7 @@ Also controls for: & -- & -- & Price change & Date change \\
 \bottomrule
 \end{tabular*}
 \begin{minipage}{\textwidth}\vspace{3pt}\scriptsize
-Notes: Linear probability models; 348 annual intervals, 53 establishments. Prior list age is the age of the effective date on the preceding survey's list. Standard errors clustered by establishment in parentheses; wild-cluster bootstrap $p$-values (Rademacher, 4,999 draws) in brackets. Under nondifferential date error the coefficient in column (3) is zero and column (1) equals $J\times$ column (2). Column (4) conditions on an outcome.
+Notes: Linear probability models; 348 intervals, 53 establishments. Clustered standard errors in parentheses; wild-cluster bootstrap $p$-values (4,999 draws) in brackets. Under nondifferential date error, column (3) is zero and column (1) equals $J\times$ column (2); column (4) conditions on an outcome.
 \end{minipage}
 \end{table}
 """
