@@ -1,0 +1,347 @@
+{
+ "ownership": {
+  "D on multi": {
+   "coef": 0.15819450638942845,
+   "se": 0.07329568337473906,
+   "p": 0.03090405576907234,
+   "n": 348,
+   "clusters": 53,
+   "wild_p": 0.041
+  },
+  "R on multi": {
+   "coef": 0.004534437798589364,
+   "se": 0.05858063163753437,
+   "p": 0.938301308885111,
+   "n": 348,
+   "clusters": 53,
+   "wild_p": 0.9328
+  },
+  "D on sci": {
+   "coef": 0.3852162134993032,
+   "se": 0.04099563170260566,
+   "p": 5.639832299044327e-21,
+   "n": 348,
+   "clusters": 53,
+   "wild_p": 0.0024
+  },
+  "R on sci": {
+   "coef": 0.11825503311501388,
+   "se": 0.07732902860832047,
+   "p": 0.12620370985456872,
+   "n": 348,
+   "clusters": 53,
+   "wild_p": 0.2352
+  },
+  "D on regional": {
+   "coef": 0.015400507052218834,
+   "se": 0.07113599483179818,
+   "p": 0.8286028003285624,
+   "n": 348,
+   "clusters": 53,
+   "wild_p": 0.8312
+  },
+  "R on regional": {
+   "coef": -0.050096380226042445,
+   "se": 0.05887893228231379,
+   "p": 0.39485984735127466,
+   "n": 348,
+   "clusters": 53,
+   "wild_p": 0.4054
+  },
+  "multi_decomposition": {
+   "gamma_D": 0.15819450638942845,
+   "gamma_R": 0.004534437798589364,
+   "J": 0.5699623674307217,
+   "J_times_gamma_R": 0.002584458902651344,
+   "gamma_D_minus_J_gamma_R": 0.1556100474867771,
+   "ci_gamma_D_minus_J_gamma_R": [
+    0.04187748583580972,
+    0.2730016814342791
+   ],
+   "share_draws_le_0": 0.004200840168033607,
+   "ci_gamma_D": [
+    0.011382520889935936,
+    0.30104129957286596
+   ],
+   "ci_gamma_R": [
+    -0.11270928034192931,
+    0.11835944680472815
+   ]
+  },
+  "metrics_independent": {
+   "n": 239,
+   "sens": 0.7901234567901234,
+   "spec": 0.8051948051948052,
+   "J": 0.5953182619849287,
+   "freq_D": 0.5983263598326359,
+   "freq_R": 0.6778242677824268,
+   "rate_new": 0.8951048951048951,
+   "rate_same": 0.3541666666666667,
+   "same_n": 96,
+   "same_chg": 34,
+   "new_n": 143,
+   "new_chg": 128,
+   "establishments": 31
+  },
+  "metrics_multi-location": {
+   "n": 109,
+   "sens": 0.92,
+   "spec": 0.5882352941176471,
+   "J": 0.5082352941176471,
+   "freq_D": 0.7614678899082569,
+   "freq_R": 0.6880733944954128,
+   "rate_new": 0.8313253012048193,
+   "rate_same": 0.23076923076923078,
+   "same_n": 26,
+   "same_chg": 6,
+   "new_n": 83,
+   "new_chg": 69,
+   "establishments": 22
+  },
+  "metrics_SCI": {
+   "n": 30,
+   "sens": 1.0,
+   "spec": 0.0,
+   "J": 0.0,
+   "freq_D": 1.0,
+   "freq_R": 0.8,
+   "rate_new": 0.8,
+   "rate_same": NaN,
+   "same_n": 0,
+   "same_chg": 0,
+   "new_n": 30,
+   "new_chg": 24,
+   "establishments": 7
+  },
+  "metrics_regional": {
+   "n": 79,
+   "sens": 0.8823529411764706,
+   "spec": 0.7142857142857143,
+   "J": 0.596638655462185,
+   "freq_D": 0.6708860759493671,
+   "freq_R": 0.6455696202531646,
+   "rate_new": 0.8490566037735849,
+   "rate_same": 0.23076923076923078,
+   "same_n": 26,
+   "same_chg": 6,
+   "new_n": 53,
+   "new_chg": 45,
+   "establishments": 17
+  }
+ },
+ "spurious_new_dates": {
+  "n": 29,
+  "other_lines": {
+   "embalming": {
+    "comparable": 26,
+    "changed": 2
+   },
+   "funeral_no_casket": {
+    "comparable": 22,
+    "changed": 8
+   }
+  },
+  "any_other_changed": 9,
+  "by_owner": {
+   "independent": 15,
+   "SCI": 6,
+   "WCF_family": 3,
+   "Thomason_family": 2,
+   "Journey": 1,
+   "Harrell_family": 1,
+   "Mission_family": 1
+  },
+  "note": "embalming and the service composite are unaudited; descriptive only"
+ },
+ "stable_same_date_other_lines": {
+  "embalming": {
+   "comparable": 74,
+   "changed": 7
+  },
+  "funeral_no_casket": {
+   "comparable": 61,
+   "changed": 23
+  }
+ },
+ "at_least_one_comparable": {
+  "n": 398,
+  "sens": 0.833976833976834,
+  "spec": 0.6258992805755396,
+  "J": 0.45987611455237354,
+  "freq_D": 0.6733668341708543,
+  "freq_R": 0.6507537688442211,
+  "rate_new": 0.8059701492537313,
+  "rate_same": 0.33076923076923076,
+  "same_n": 130,
+  "same_chg": 43,
+  "new_n": 268,
+  "new_chg": 216,
+  "establishments": 58
+ },
+ "one_comparable_only": {
+  "n": 50,
+  "sens": 0.8636363636363636,
+  "spec": 0.17857142857142858,
+  "J": 0.04220779220779214,
+  "freq_D": 0.84,
+  "freq_R": 0.44,
+  "rate_new": 0.4523809523809524,
+  "rate_same": 0.375,
+  "same_n": 8,
+  "same_chg": 3,
+  "new_n": 42,
+  "new_chg": 19,
+  "establishments": 21,
+  "cremation_only": 31
+ },
+ "dc_classes": {
+  "all": {
+   "persistent change under a list at least 3 years old": 11,
+   "persistent change, recent list": 10,
+   "returns to an earlier level": 4,
+   "same change at a sister location": 2,
+   "survey note on crematory fee": 1
+  },
+  "main": {
+   "persistent change under a list at least 3 years old": 10,
+   "persistent change, recent list": 9,
+   "returns to an earlier level": 4,
+   "same change at a sister location": 2,
+   "survey note on crematory fee": 1
+  },
+  "increases_main": 20,
+  "median_list_age": 2.086242299794661
+ },
+ "same_date_age": {
+  "repriced_median_age": 2.1889117043121153,
+  "stable_median_age": 1.917864476386037,
+  "repriced_share_age_ge3": 0.4,
+  "stable_share_age_ge3": 0.17073170731707318
+ },
+ "sim_misclassified_date": {
+  "Beta(2.72,1.28), sens .831, spec .739": {
+   "gD_FE": {
+    "mean": 0.0893880162128842,
+    "sd": 0.02555860591558711,
+    "p2_5": 0.041782734786935456,
+    "p97_5": 0.1403324070115257
+   },
+   "gR_FE": {
+    "mean": 0.04249789658195341,
+    "sd": 0.026032212095019356,
+    "p2_5": -0.008731081187758262,
+    "p97_5": 0.09251434009364594
+   },
+   "gD_minus_JgR_FE": {
+    "mean": 0.0648719397212925,
+    "sd": 0.02304399930627519,
+    "p2_5": 0.020725988879794814,
+    "p97_5": 0.11071578350670586
+   },
+   "gD_year": {
+    "mean": -0.02248196566541507,
+    "sd": 0.02479566439905081,
+    "p2_5": -0.06608661319613804,
+    "p97_5": 0.02849296467743122
+   },
+   "gR_year": {
+    "mean": -0.045421254677587286,
+    "sd": 0.02536658029420402,
+    "p2_5": -0.08901942248330495,
+    "p97_5": 0.007057988688785496
+   },
+   "gD_minus_JgR_year": {
+    "mean": 0.0036188266775369674,
+    "sd": 0.02003072660871991,
+    "p2_5": -0.03221038906114433,
+    "p97_5": 0.04664335227812229
+   }
+  },
+  "Beta(1.36,0.64), sens .831, spec .739": {
+   "gD_FE": {
+    "mean": 0.08417751234840262,
+    "sd": 0.02629896970012538,
+    "p2_5": 0.038403726051963134,
+    "p97_5": 0.14620586509341407
+   },
+   "gR_FE": {
+    "mean": 0.035569592026899674,
+    "sd": 0.023554475275883557,
+    "p2_5": -0.012477613124497427,
+    "p97_5": 0.08153390683858491
+   },
+   "gD_minus_JgR_FE": {
+    "mean": 0.06370106765534136,
+    "sd": 0.02386447937878365,
+    "p2_5": 0.02295089345511475,
+    "p97_5": 0.11228216284973554
+   },
+   "gD_year": {
+    "mean": -0.03891402010158889,
+    "sd": 0.02358484953605079,
+    "p2_5": -0.07973705273891704,
+    "p97_5": 0.013500954174607335
+   },
+   "gR_year": {
+    "mean": -0.07358199288638005,
+    "sd": 0.02417930666771359,
+    "p2_5": -0.1181175220429196,
+    "p97_5": -0.021741815834624832
+   },
+   "gD_minus_JgR_year": {
+    "mean": 0.0031641599370917516,
+    "sd": 0.020274745766462432,
+    "p2_5": -0.03268292802219796,
+    "p97_5": 0.045739617481918744
+   }
+  },
+  "Beta(2.72,1.28), perfect date": {
+   "gD_FE": {
+    "mean": 0.07729721773498832,
+    "sd": 0.023636042564119223,
+    "p2_5": 0.03407086284975329,
+    "p97_5": 0.1264988355144264
+   },
+   "gR_FE": {
+    "mean": 0.07729721773498832,
+    "sd": 0.023636042564119223,
+    "p2_5": 0.03407086284975329,
+    "p97_5": 0.1264988355144264
+   },
+   "gD_minus_JgR_FE": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "p2_5": 0.0,
+    "p97_5": 0.0
+   },
+   "gD_year": {
+    "mean": -0.06957650624006785,
+    "sd": 0.02205305632112895,
+    "p2_5": -0.10803225687130052,
+    "p97_5": -0.021491855177388657
+   },
+   "gR_year": {
+    "mean": -0.06957650624006785,
+    "sd": 0.02205305632112895,
+    "p2_5": -0.10803225687130052,
+    "p97_5": -0.021491855177388657
+   },
+   "gD_minus_JgR_year": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "p2_5": 0.0,
+    "p97_5": 0.0
+   }
+  }
+ },
+ "austin_list_age": {
+  "gD_FE": 0.08826,
+  "gR_FE": 0.0446,
+  "gD_minus_JgR_FE": 0.06284,
+  "gD_year": -0.076,
+  "gR_year": -0.008
+ },
+ "fee_stable_new_date_other_changed": 0.75,
+ "fee_stable_new_date_n": 113,
+ "fee_stable_new_date_other_observed": 104
+}
